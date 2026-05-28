@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard SDR - Campanha Copa</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brasil: {
+                            green: '#0b2b17', // Verde escuro principal
+                            lightgreen: '#1a4f2e', // Verde secundário para cards
+                            yellow: '#fde047', // Amarelo Brasil
+                            blue: '#3b82f6' // Azul Brasil
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Customizando a barra de rolagem para combinar com o tema escuro */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0b2b17;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #1a4f2e;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #fde047;
+        }
+        .script-content span.highlight {
+            color: #fde047;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body class="bg-brasil-green text-gray-100 min-h-screen p-4 md:p-8 font-sans antialiased">
+
+    <div class="max-w-6xl mx-auto">
+        <!-- Header -->
+        <header class="flex flex-col md:flex-row items-center justify-between border-b border-brasil-lightgreen pb-6 mb-8">
+            <div class="flex items-center gap-4 mb-4 md:mb-0">
+                <div class="bg-brasil-lightgreen p-3 rounded-full text-brasil-yellow text-3xl shadow-lg border border-brasil-yellow/20">
+                    <i class="ph-fill ph-trophy"></i>
+                </div>
+                <div>
+                    <h1 class="text-2xl md:text-3xl font-bold text-white tracking-tight">Manual SDR <span class="text-brasil-yellow">Copa do Mundo</span></h1>
+                    <p class="text-sm text-gray-400 mt-1">Scripts otimizados para agendamento presencial</p>
+                </div>
+            </div>
+            <div class="flex items-center gap-2 bg-brasil-lightgreen px-4 py-2 rounded-lg border border-brasil-yellow/20">
+                <div class="w-2 h-2 rounded-full bg-green-500 animate-pulse"></div>
+                <span class="text-sm font-medium">Campanha Ativa</span>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+
+            <!-- Card Script 1 -->
+            <div class="bg-brasil-lightgreen rounded-xl p-6 shadow-2xl border border-white/5 relative flex flex-col">
+                <div class="flex justify-between items-start mb-4">
+                    <div>
+                        <h2 class="text-xl font-bold text-brasil-yellow flex items-center gap-2">
+                            <i class="ph-fill ph-user-plus"></i> Leads Novos
+                        </h2>
+                        <p class="text-xs text-gray-400 mt-1">Foco Direto, MAPA e Fechamento Presumido</p>
+                    </div>
+                    <button id="btn-copy-1" onclick="copyText('script-1', 'btn-copy-1')" class="bg-brasil-yellow hover:bg-yellow-300 text-brasil-green font-bold py-1.5 px-3 rounded-lg text-sm transition-colors flex items-center gap-2 shadow-md">
+                        <i class="ph ph-copy"></i> Copiar Script
+                    </button>
+                </div>
+                
+                <div id="script-1" class="bg-brasil-green/50 rounded-lg p-5 text-sm leading-relaxed text-gray-300 flex-grow script-content border border-black/20">
+<p class="mb-3"><strong>SDR:</strong> "Olá, [Nome do Cliente]! Aqui é o(a) [Seu Nome], da [Nome da Loja]. Vi que você demonstrou interesse nos nossos seminovos e estou te ligando porque estamos com a nossa campanha especial de Copa do Mundo ativa aqui na loja! Tudo bem com você?"</p>
+
+<p class="mb-3"><strong>Cliente:</strong> "Tudo bem."</p>
+
+<p class="mb-3"><strong>SDR:</strong> "Que maravilha. [Nome], para eu entender exatamente o que você busca e te apresentar as melhores opções, <span class="highlight">você precisa de um veículo para uso pessoal diário, para viajar com a família, ou focado em trabalho?</span> Ah, e a decisão do modelo é só sua ou você costuma avaliar junto com sua esposa/marido?"</p>
+
+<p class="mb-3"><strong>SDR:</strong> "Legal! Durante os dias do nosso Feirão da Copa, nós liberamos condições de financiamento e negociação muito agressivas. Para eu já separar os carros que se encaixam na sua realidade, <span class="highlight">você tem em mente uma ideia de valor para a entrada e o quanto ficaria confortável na sua parcela mensal?</span> <em>[Aguardar resposta]</em> Perfeito, com essa entrada de [R$ X] e parcelas em torno de [R$ Y], temos excelentes opções de [Hatch/SUV/Sedan] aqui no estoque."</p>
+
+<p><strong>SDR:</strong> "E o grande diferencial de comprar agora é o seguinte: fechando negócio com a gente durante os dias do Feirão, além de participar do nosso desafio valendo uma Smart TV de 65'', você ganha na hora nosso Kit Copa Exclusivo (Copo Térmico e Tábua de Churrasco ou o Balde de Pipoca gigante). <span class="highlight">Então, para agendarmos a sua visita para você conferir os carros amanhã, fica melhor no período da manhã ou da tarde?</span>"</p>
+                </div>
+            </div>
+
+            <!-- Card Script 2 -->
+            <div class="bg-brasil-lightgreen rounded-xl p-6 shadow-2xl border border-white/5 relative flex flex-col">
+                <div class="flex justify-between items-start mb-4">
+                    <div>
+                        <h2 class="text-xl font-bold text-brasil-yellow flex items-center gap-2">
+                            <i class="ph-fill ph-users-three"></i> Reativação (+1 Ano)
+                        </h2>
+                        <p class="text-xs text-gray-400 mt-1">Foco em Upgrade, Presente de 1 Ano e Agendamento</p>
+                    </div>
+                    <button id="btn-copy-2" onclick="copyText('script-2', 'btn-copy-2')" class="bg-brasil-yellow hover:bg-yellow-300 text-brasil-green font-bold py-1.5 px-3 rounded-lg text-sm transition-colors flex items-center gap-2 shadow-md">
+                        <i class="ph ph-copy"></i> Copiar Script
+                    </button>
+                </div>
+                
+                <div id="script-2" class="bg-brasil-green/50 rounded-lg p-5 text-sm leading-relaxed text-gray-300 flex-grow script-content border border-black/20">
+<p class="mb-3"><strong>SDR:</strong> "Sr(a). [Nome do Cliente], bom dia! Aqui é o(a) [Seu Nome], da [Nome da Loja]. Tudo bem?"</p>
+
+<p class="mb-3"><strong>SDR:</strong> "Estou entrando em contato porque vi no nosso sistema que completou pouco mais de um ano que o(a) senhor(a) comprou o [Modelo do Carro] com a gente. Queria saber de forma bem rápida: <span class="highlight">como tem sido a sua experiência com o carro neste período?</span>" <em>[Ouvir o feedback com atenção]</em></p>
+
+<p class="mb-3"><strong>SDR:</strong> "Fico muito feliz em saber! O motivo da minha ligação é que temos um presente para comemorar esse 1 ano de parceria. <span class="highlight">O senhor ganhou um voucher nosso para uma lavagem completa gratuita no nosso lava-jato parceiro.</span> Para retirar o seu voucher físico, é só passar aqui na loja."</p>
+
+<p><strong>SDR:</strong> "Aproveitando o clima de Copa do Mundo e que o senhor virá buscar o voucher, enquanto toma um café com a gente, nossa equipe já faz uma avaliação sem compromisso do seu carro. Estamos pagando acima da tabela devido à ação da Copa. De repente, vale a pena fazer um upgrade, sair de carro novo e ainda levar nosso Kit Churrasco Exclusivo para assistir aos jogos! <span class="highlight">Então, para agendarmos a retirada do seu presente, o senhor prefere amanhã de manhã ou à tarde?</span>"</p>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Tabela de Objeções -->
+        <div class="mt-8 bg-brasil-lightgreen rounded-xl shadow-2xl border border-white/5 overflow-hidden">
+            <div class="p-6 border-b border-brasil-green/50">
+                <h2 class="text-xl font-bold text-white flex items-center gap-2">
+                    <i class="ph-fill ph-shield-warning text-brasil-yellow"></i> Contorno de Objeções Comuns
+                </h2>
+                <p class="text-sm text-gray-400 mt-1">Como manter a conversa viva e focar no agendamento sem pressão.</p>
+            </div>
+            
+            <div class="overflow-x-auto">
+                <table class="w-full text-left border-collapse">
+                    <thead>
+                        <tr class="bg-brasil-green/80 text-brasil-yellow text-sm uppercase tracking-wider">
+                            <th class="p-4 w-1/3 border-b border-brasil-green">Objeção do Cliente</th>
+                            <th class="p-4 border-b border-brasil-green">Resposta Ajustada do SDR</th>
+                        </tr>
+                    </thead>
+                    <tbody class="text-sm text-gray-300">
+                        <tr class="hover:bg-brasil-green/40 transition-colors border-b border-brasil-green/30">
+                            <td class="p-4 font-medium text-white border-r border-brasil-green/30">"Não quero trocar de carro agora, o meu está bom."</td>
+                            <td class="p-4 leading-relaxed">"Compreendo perfeitamente, [Nome]. Se o carro está atendendo bem à sua família, isso é o mais importante! Mas venha apenas buscar o seu voucher de lavagem gratuita, que é seu por direito como nosso cliente. Aproveita para tomar um café com a gente. <span class="text-brasil-yellow font-semibold">Então, para agendarmos, fica bom pra você amanhã à tarde?</span>"</td>
+                        </tr>
+                        <tr class="hover:bg-brasil-green/40 transition-colors border-b border-brasil-green/30">
+                            <td class="p-4 font-medium text-white border-r border-brasil-green/30">"Vou pensar e depois retorno."</td>
+                            <td class="p-4 leading-relaxed">"Claro, [Nome], é uma decisão importante. Só para ser transparente com você: as condições de avaliação e os brindes da Copa são limitados a quem visitar a loja nos dias do Feirão. Se você deixar para depois, os estoques dos brindes podem acabar. Vamos deixar um horário agendado, e se houver imprevisto, nós reagendamos sem problemas. <span class="text-brasil-yellow font-semibold">Prefere amanhã às 10h ou às 14h?</span>"</td>
+                        </tr>
+                        <tr class="hover:bg-brasil-green/40 transition-colors">
+                            <td class="p-4 font-medium text-white border-r border-brasil-green/30">"Estou sem tempo na agenda."</td>
+                            <td class="p-4 leading-relaxed">"Eu entendo, a correria do dia a dia é grande! Mas [Nome], essa campanha com os brindes da Copa e a avaliação supervalorizada é pontual. Podemos reservar um horário bem focado para você não perder tempo. Leva 15 minutinhos. <span class="text-brasil-yellow font-semibold">Então, para agendarmos rapidinho, fica melhor no final do dia ou na hora do almoço?</span>"</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- JavaScript para a função de cópia -->
+    <script>
+        function copyText(elementId, buttonId) {
+            // Pega o conteúdo do elemento, mantendo quebras de linha mas removendo tags HTML
+            const el = document.getElementById(elementId);
+            // Cria um elemento temporário para extrair texto limpo com quebras de linha adequadas
+            let textToCopy = el.innerText; 
+
+            // Cria um textarea escondido para executar o comando de cópia (compatibilidade com iframes)
+            const textArea = document.createElement("textarea");
+            textArea.value = textToCopy;
+            // Evita scroll na tela ao adicionar o textarea
+            textArea.style.position = "fixed";
+            textArea.style.top = "-9999px";
+            textArea.style.left = "-9999px";
+            
+            document.body.appendChild(textArea);
+            textArea.focus();
+            textArea.select();
+
+            try {
+                const successful = document.execCommand('copy');
+                if (successful) {
+                    const btn = document.getElementById(buttonId);
+                    const originalHTML = btn.innerHTML;
+                    
+                    // Feedback visual
+                    btn.innerHTML = '<i class="ph-bold ph-check"></i> Copiado!';
+                    btn.classList.remove('bg-brasil-yellow', 'text-brasil-green', 'hover:bg-yellow-300');
+                    btn.classList.add('bg-green-500', 'text-white', 'hover:bg-green-600');
+                    
+                    // Retorna ao estado original após 2 segundos
+                    setTimeout(() => {
+                        btn.innerHTML = originalHTML;
+                        btn.classList.remove('bg-green-500', 'text-white', 'hover:bg-green-600');
+                        btn.classList.add('bg-brasil-yellow', 'text-brasil-green', 'hover:bg-yellow-300');
+                    }, 2000);
+                } else {
+                    console.error('Falha ao copiar texto.');
+                }
+            } catch (err) {
+                console.error('Erro ao executar o comando de cópia', err);
+            }
+
+            document.body.removeChild(textArea);
+        }
+    </script>
+</body>
+</html>
